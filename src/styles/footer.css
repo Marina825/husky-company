@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+
+.footer {
+  background-color: #185FA4; /* тёмный синий фон */
+  width: 100%;
+  padding: 20px 50px;
+  box-sizing: border-box;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between; /* текст слева, иконки справа */
+  align-items: center; /* вертикальное центрирование */
+  max-width: 1320px;
+  margin: 0 auto;
+  flex-wrap: nowrap; /* все элементы в один ряд */
+}
+
+.footer-left {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap; /* чтобы текст не переносился */
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* расстояние между иконками */
+}
+
+.footer-right img {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* --- Адаптив --- */
+
+/* Планшеты */
+@media (max-width: 992px) {
+  .footer-left {
+    font-size: 18px;
+  }
+
+  .footer-right img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .footer {
+    padding: 18px 30px;
+  }
+}
+
+/* Мобильные */
+@media (max-width: 576px) {
+  .footer-left {
+    font-size: 16px;
+  }
+
+  .footer-right img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .footer {
+    padding: 16px 15px;
+  }
+
+  /* сохраняем один ряд на мобильных, уменьшая расстояние */
+  .footer-container {
+    justify-content: space-between;
+  }
+
+  .footer-right {
+    gap: 12px;
+  }
+}

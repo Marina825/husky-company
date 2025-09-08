@@ -1,0 +1,224 @@
+/* --- Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+/* --- Form Section --- */
+.form-section {
+  width: 100%;
+  max-width: 1320px;
+  margin: 20px auto; /* отступ сверху/снизу + центрирование */
+  padding: 20px 40px; /* верх/низ и боковые отступы */
+  background-color: #F2F8FD;
+  border-radius: 40px;
+  box-sizing: border-box;
+
+}
+.form-container {
+  width: 100%;
+  margin: 0 auto; /* центрирование */
+  padding: 0 15px; /* отступы по бокам сайта */
+  box-sizing: border-box;
+}
+
+/* Booking Form заголовок над блоком */
+.form-main-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: clamp(20px, 4vw, 28px);
+  text-align: center;
+  margin:clamp(40px, 5vw, 50px) 0 clamp(40px, 5vw, 50px) 0;
+}
+
+/* Wrapper с колонками */
+.form-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 320px;     /* фиксированная ширина */
+  max-width: 100%;  /* чтобы не ломалось на телефонах */
+}
+
+.form-fields input,
+.form-fields button {
+  width: 100%;
+}
+
+/* Левая колонка */
+.form-left {
+  flex: 2;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Правая колонка (форма) */
+.form-right {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Section title */
+.section-title {
+  display: flex;
+  align-items: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(14px, 2vw, 18px);
+  font-weight: 700;
+}
+.section-title img {
+  width: clamp(18px, 4vw, 26px);
+  margin-left: 8px;
+}
+
+/* Guarantees */
+.guarantees-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* маленький зазор между пунктами */
+  margin-bottom: 20px; /* отступ после блока перед Ask Us */
+}
+.guarantee-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.guarantee-item img {
+  width: clamp(14px, 3vw, 20px);
+}
+.guarantee-item span {
+  font-size: clamp(14px, 2vw, 18px);
+  width: 100%;
+}
+
+/* Questions */
+.questions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px; /* маленький зазор между строками */
+  font-size: clamp(14px, 2vw, 18px);
+  color: #333;
+  line-height: 1.4;
+  margin-bottom: 20px; /* отступ снизу, перед Contact Us */
+}
+/* Contacts */
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(14px,2vw,18px);
+}
+.contact-item img {
+  width: clamp(16px,3vw,20px);
+}
+.contact-item div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.contact-subtext {
+  font-weight: 700;
+  color: #555;
+  font-size: clamp(12px,2vw,16px);
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+.contact-form input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: clamp(14px, 2vw, 16px);
+  max-width: 320px;
+  width: 100%;
+}
+.contact-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 0;
+  border-radius: 6px;
+  border: none;
+  background-color: #0077cc;
+  color: #fff;
+  font-size: clamp(14px,2vw,16px);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  max-width: 320px;
+  width: 100%;
+}
+.contact-form button:hover { background-color: #005fa3; }
+.contact-form button:active { transform: scale(0.97); }
+.contact-form button img { width: clamp(14px,3vw,18px); }
+
+/* --- Media Queries --- */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .form-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .form-left,
+  .form-right {
+    width: 100%;
+    min-width: auto;
+  }
+  .form-section {
+    padding: 20px 30px;
+    border-radius: 25px;
+  }
+  .form-container { padding: 15px; }
+
+  .contact-form input,
+  .contact-form button {
+    max-width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .form-section { padding: 25px 16px; border-radius: 20px; }
+  .contact-form input, .contact-form button { font-size: 14px; padding: 8px; }
+  .form-main-title { font-size: 2rem; }
+  .form-container { padding: 15px;padding-top: unset; }
+}
+
+/* Very small screens */
+@media (max-width: 400px) {
+  .form-main-title { font-size: 18px; line-height: 1.2; }
+  .section-title { font-size: 14px; }
+  .guarantee-item span,
+  .questions,
+  .contact-item,
+  .contact-subtext { font-size: 13px; }
+  .contact-form input,
+  .contact-form button { font-size: 14px; padding: 6px; }
+  .form-wrapper { gap: 12px; }
+}

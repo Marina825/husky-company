@@ -1,0 +1,727 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Desktop nav - РАВНОМЕРНОЕ РАСПРЕДЕЛЕНИЕ */
+.header-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #F2F8FD;
+  position: relative;
+  z-index: 10;
+  gap: 20px;
+}
+
+.logo-header {
+  height: clamp(36px, 4.2vw, 56px);
+  flex-shrink: 0;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 25px);
+  flex-wrap: wrap;
+  align-items: center;
+  flex: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header-list a {
+  text-decoration: none;
+  color: #222;
+  font-size: clamp(14px, 1.4vw, 18px);
+  cursor: pointer;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+  padding: 8px clamp(4px, 1vw, 12px);
+  font-weight: 500;
+}
+
+.header-list a:hover {
+  color: #0077cc;
+  transform: translateY(-1px);
+}
+
+.book-service-btn {
+  padding: 12px clamp(16px, 2vw, 24px);
+  border-radius: 8px;
+  border: none;
+  background-color: #0077cc;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Montserrat', sans-serif;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.book-service-btn:hover {
+  background-color: #005fa3;
+  transform: translateY(-1px);
+}
+
+.desktop-btn {
+  margin-left: auto;
+}
+
+.burger-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;
+  height: 20px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+.burger-btn span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: #222;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Mobile menu */
+.mobile-menu {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  width: 280px;
+  background-color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  border-radius: 12px;
+  z-index: 1000;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.mobile-menu-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mobile-menu-inner a {
+  color: #222;
+  font-size: 16px;
+  padding: 12px 16px;
+  cursor: pointer;
+  text-align: left;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.mobile-menu-inner a:hover {
+  background-color: #f8f9fa;
+  color: #0077cc;
+  transform: translateX(4px);
+}
+
+.mobile-book {
+  background-color: #0077cc;
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.mobile-book:hover {
+  background-color: #005fa3;
+  transform: translateY(-2px);
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+  background-color: #f8f9fa;
+  color: #222;
+}
+
+/* HEADER IMAGE + TEXT */
+.textImageHeader {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  min-height: 500px;
+  overflow: hidden;
+}
+
+.image-header {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.text-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 clamp(16px, 5vw, 64px);
+}
+
+.text-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+  width: 100%;
+  gap: 35px;
+}
+
+.text-container {
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  line-height: 1.4;
+}
+
+.main-text {
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.2;
+}
+
+.typing-text-wrapper {
+  min-height: 140px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.typing-text {
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 500;
+  line-height: 1.6;
+  margin: 0;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  text-align: left;
+  max-width: 100%;
+}
+
+/* Убираем принудительные переносы в тексте */
+.typing-text br {
+  display: none;
+}
+
+.sub-text {
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 500;
+  margin-top: 20px;
+  opacity: 0.9;
+}
+
+/* КНОПКА В ТЕКСТЕ */
+.header-cta {
+  margin-top: 10px;
+}
+
+.overlay-btn {
+  padding: 14px 32px;
+  font-size: clamp(14px, 1.5vw, 16px);
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* CURSOR */
+.cursor {
+  display: inline-block;
+  width: 1ch;
+  animation: blink 0.7s steps(1) infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+/* ОПТИМИЗАЦИЯ ДЛЯ УЗКИХ МОБИЛЬНЫХ ЭКРАНОВ 322px - 479px */
+@media (min-width: 322px) and (max-width: 479px) {
+  .textImageHeader {
+    height: 95vh; /* БОЛЬШЕ ВЫСОТА */
+    min-height: 450px;
+  }
+  
+  .text-content-wrapper {
+    max-width: 280px; /* УЖЕ ШИРИНА */
+    gap: 25px;
+  }
+  
+  .main-text {
+    font-size: clamp(24px, 7vw, 28px);
+    margin-bottom: 15px;
+    line-height: 1.1;
+  }
+  
+  .typing-text-wrapper {
+    min-height: 180px; /* БОЛЬШЕ ВЫСОТА ДЛЯ ТЕКСТА */
+  }
+  
+  .typing-text {
+    font-size: clamp(13px, 3.5vw, 15px);
+    line-height: 1.5;
+    word-spacing: -0.3px;
+    letter-spacing: -0.1px;
+  }
+  
+  .sub-text {
+    font-size: clamp(15px, 3.8vw, 17px);
+    margin-top: 15px;
+    line-height: 1.3;
+  }
+  
+  .text-overlay {
+    padding: 0 15px;
+    justify-content: flex-start;
+    padding-top: 40px; /* СДВИГАЕМ ВНИЗ ДЛЯ ЛУЧШЕГО ВИДА */
+  }
+  
+  .overlay-btn {
+    padding: 12px 28px;
+    font-size: clamp(13px, 3vw, 15px);
+  }
+}
+
+/* БОЛЬШИЕ ЭКРАНЫ - ДЕСКТОП */
+@media (min-width: 1025px) {
+  .text-content-wrapper {
+    gap: 40px;
+    max-width: 850px;
+  }
+  
+  .main-text {
+    font-size: clamp(36px, 5.5vw, 60px);
+    margin-bottom: 25px;
+  }
+  
+  .typing-text {
+    font-size: clamp(17px, 2.2vw, 22px);
+    line-height: 1.7;
+  }
+  
+  .sub-text {
+    font-size: clamp(20px, 2.5vw, 26px);
+    margin-top: 25px;
+  }
+}
+
+/* ОСНОВНЫЕ ИСПРАВЛЕНИЯ ДЛЯ ПЕРЕНОСА ТЕКСТА */
+@media (max-width: 600px) {
+  .typing-text {
+    font-size: clamp(14px, 3.5vw, 16px);
+    line-height: 1.4;
+    word-spacing: -0.5px;
+    letter-spacing: -0.2px;
+  }
+  
+  .text-content-wrapper {
+    max-width: 100%;
+    gap: 25px;
+  }
+  
+  .text-overlay {
+    padding: 0 20px;
+    justify-content: center;
+  }
+  
+  .main-text {
+    margin-bottom: 15px;
+  }
+  
+  .sub-text {
+    margin-top: 15px;
+  }
+  
+  .header-cta {
+    margin-top: 5px;
+  }
+}
+
+@media (max-width: 510px) {
+  .typing-text {
+    font-size: clamp(13px, 3.2vw, 15px);
+    line-height: 1.35;
+    hyphens: manual;
+  }
+  
+  .main-text {
+    font-size: clamp(24px, 6vw, 30px);
+  }
+  
+  .sub-text {
+    font-size: clamp(14px, 3.2vw, 16px);
+  }
+  
+  .text-content-wrapper {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .typing-text {
+    font-size: clamp(12px, 3vw, 14px);
+    line-height: 1.3;
+  }
+  
+  .main-text {
+    font-size: clamp(22px, 5.5vw, 28px);
+  }
+  
+  .text-content-wrapper {
+    gap: 18px;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .header-list {
+    padding: 16px 20px;
+    gap: 15px;
+  }
+  
+  .nav-links {
+    gap: clamp(8px, 1.5vw, 20px);
+    max-width: 700px;
+  }
+  
+  .text-content-wrapper {
+    max-width: 700px;
+    gap: 30px;
+  }
+  
+  .main-text {
+    font-size: clamp(28px, 4.5vw, 46px);
+  }
+  
+  .typing-text {
+    font-size: clamp(15px, 1.8vw, 18px);
+  }
+  
+  .sub-text {
+    font-size: clamp(17px, 2vw, 20px);
+  }
+}
+
+@media (max-width: 1024px) {
+  .header-list { 
+    padding: 14px 18px; 
+    gap: 12px;
+  }
+  
+  .logo-header { 
+    height: clamp(32px, 4.2vw, 48px); 
+  }
+  
+  .nav-links {
+    gap: clamp(6px, 1.2vw, 15px);
+    max-width: 600px;
+  }
+  
+  .header-list a {
+    font-size: clamp(13px, 1.2vw, 16px);
+    padding: 6px clamp(3px, 0.8vw, 10px);
+  }
+  
+  .book-service-btn {
+    padding: 10px clamp(14px, 1.8vw, 20px);
+    font-size: clamp(13px, 1.2vw, 16px);
+  }
+  
+  .textImageHeader { 
+    height: 80vh; 
+  }
+  
+  .text-content-wrapper {
+    max-width: 600px;
+    gap: 25px;
+  }
+  
+  .typing-text-wrapper { 
+    min-height: 120px; 
+  }
+  
+  .main-text {
+    font-size: clamp(26px, 4vw, 40px);
+    margin-bottom: 18px;
+  }
+  
+  .typing-text {
+    font-size: clamp(14px, 1.6vw, 16px);
+    line-height: 1.5;
+  }
+  
+  .sub-text {
+    font-size: clamp(16px, 1.8vw, 18px);
+    margin-top: 18px;
+  }
+  
+  .overlay-btn {
+    padding: 14px 32px;
+    font-size: clamp(14px, 1.5vw, 16px);
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-links {
+    gap: clamp(4px, 1vw, 12px);
+  }
+  
+  .header-list a {
+    font-size: clamp(12px, 1.1vw, 14px);
+    padding: 5px clamp(2px, 0.7vw, 8px);
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links, 
+  .desktop-btn { 
+    display: none; 
+  }
+  
+  .burger-btn { 
+    display: flex; 
+  }
+  
+  .header-list {
+    padding: 12px 16px;
+    justify-content: space-between;
+  }
+  
+  .textImageHeader { 
+    height: 70vh; 
+    min-height: 450px;
+  }
+  
+  .text-content-wrapper { 
+    max-width: 90%; 
+    gap: 20px;
+  }
+  
+  .typing-text-wrapper { 
+    min-height: 130px; 
+  }
+  
+  .text-overlay {
+    justify-content: center;
+    padding: 0 20px;
+  }
+  
+  .main-text {
+    font-size: clamp(24px, 4.8vw, 34px);
+    margin-bottom: 15px;
+  }
+  
+  .typing-text { 
+    font-size: clamp(13px, 2.2vw, 15px);
+    line-height: 1.45;
+  }
+  
+  .sub-text { 
+    font-size: clamp(15px, 2.4vw, 17px);
+    margin-top: 15px;
+  }
+  
+  .overlay-btn {
+    padding: 12px 28px;
+    font-size: clamp(13px, 1.7vw, 15px);
+  }
+  
+  .mobile-menu {
+    top: 60px;
+    right: 15px;
+    width: 250px;
+    max-height: 350px;
+  }
+  
+  .mobile-menu-inner a {
+    font-size: 15px;
+    padding: 10px 14px;
+  }
+  
+  .mobile-book {
+    padding: 12px 18px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .textImageHeader { 
+    height: 85vh; 
+    min-height: 400px;
+  }
+  
+  .text-content-wrapper { 
+    max-width: 100%; 
+    gap: 18px;
+  }
+  
+  .main-text { 
+    font-size: clamp(22px, 6.5vw, 30px);
+    margin-bottom: 12px;
+  }
+  
+  .typing-text { 
+    font-size: clamp(12px, 3.2vw, 14px); 
+    line-height: 1.35;
+  }
+  
+  .sub-text { 
+    font-size: clamp(14px, 3.5vw, 16px); 
+    margin-top: 12px;
+  }
+  
+  .typing-text-wrapper { 
+    min-height: 110px; 
+  }
+  
+  .overlay-btn {
+    padding: 11px 24px;
+    font-size: clamp(12px, 2.7vw, 14px);
+  }
+  
+  .header-list {
+    padding: 10px 15px;
+  }
+  
+  .mobile-menu {
+    top: 55px;
+    right: 10px;
+    width: 220px;
+    max-height: 320px;
+    padding: 16px;
+  }
+  
+  .mobile-menu-inner {
+    gap: 8px;
+  }
+  
+  .mobile-menu-inner a {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+  
+  .mobile-book {
+    padding: 10px 16px;
+    font-size: 14px;
+    margin-top: 8px;
+  }
+  
+  .close-btn {
+    top: 8px;
+    right: 8px;
+    font-size: 20px;
+    width: 25px;
+    height: 25px;
+  }
+}
+
+@media (max-width: 360px) {
+  .main-text {
+    font-size: clamp(20px, 6vw, 26px);
+  }
+  
+  .typing-text {
+    font-size: clamp(11px, 3vw, 13px);
+  }
+  
+  .sub-text {
+    font-size: clamp(13px, 3.2vw, 15px);
+  }
+  
+  .typing-text-wrapper {
+    min-height: 100px;
+  }
+  
+  .overlay-btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+  
+  .text-content-wrapper {
+    gap: 15px;
+  }
+  
+  .mobile-menu {
+    width: 200px;
+    max-height: 300px;
+  }
+  
+  .mobile-menu-inner a {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+}
+
+/* Анимация для бургер-меню */
+.burger-btn.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.burger-btn.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-btn.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}

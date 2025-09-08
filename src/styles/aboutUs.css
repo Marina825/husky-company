@@ -1,0 +1,98 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* запрещаем горизонтальный скролл */
+}
+
+.aboutUs {
+  width: 100%;
+  background: #F2F8FD;
+  padding: 50px clamp(20px, 5%, 80px); /* адаптивные отступы */
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  text-align: center;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+  z-index: 1;
+}
+
+/* логотип */
+.logoAboutUs {
+  display: block;
+  margin: 0 auto 20px;
+  height: clamp(50px, 6vw, 60px);
+  max-width: 150px;
+}
+
+/* заголовок About Us с жирным Husky Cleaning */
+.title-aboutUs {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(22px, 3vw, 28px);
+  margin-bottom: 25px;
+  font-weight: 400;
+  color: #222;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.text-aboutUs .highlight {
+  font-weight: 700;
+}
+
+.text-aboutUs {
+  font-size: clamp(14px, 1.8vw, 18px);
+  line-height: 1.6;
+  margin-bottom: 18px;
+  color: #222;
+  max-width: 1200px;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* последний абзац без нижнего margin */
+.text-aboutUs:last-child {
+  margin-bottom: 0;
+}
+
+/* Планшет */
+@media (max-width: 1024px) {
+  .aboutUs {
+    padding: 40px 30px;
+  }
+  .title-aboutUs {
+    font-size: clamp(20px, 3.5vw, 24px);
+  }
+  .text-aboutUs {
+    font-size: clamp(13px, 2.5vw, 16px);
+  }
+}
+
+/* Мобильные устройства */
+@media (max-width: 768px) {
+  .aboutUs {
+    padding: 30px 20px;
+  }
+  .title-aboutUs {
+    font-size: clamp(18px, 4vw, 22px);
+  }
+  .text-aboutUs {
+    font-size: clamp(12px, 3.5vw, 15px);
+    line-height: 1.5;
+  }
+}
+
+/* Очень маленькие экраны */
+@media (max-width: 480px) {
+  .aboutUs {
+    padding: 20px 15px;
+  }
+  .title-aboutUs {
+    font-size: clamp(16px, 5vw, 20px);
+  }
+  .text-aboutUs {
+    font-size: clamp(11px, 4vw, 14px);
+    line-height: 1.4;
+  }
+}
