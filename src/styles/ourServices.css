@@ -5,7 +5,6 @@
   box-sizing: border-box;
 }
 
-/* --- Services Section --- */
 .services-title {
   font-family: 'Poppins', sans-serif;
   text-align: center;
@@ -60,7 +59,32 @@
   padding: 0 10px;
 }
 
-/* Специальный медиа-запрос для узкого диапазона 386-406px */
+.hover-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  z-index: 1;
+}
+
+.hover-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  z-index: 1;
+}
+
+.service-item > img,
+.service-item > div {
+  position: relative;
+  z-index: 2;
+}
+
 @media (max-width: 406px) and (min-width: 386px) {
   .services-container {
     gap: 12px;
@@ -86,7 +110,6 @@
   }
 }
 
-/* Services - Tablet */
 @media (max-width: 992px) {
   .service-item {
     max-width: 260px;
@@ -101,7 +124,6 @@
   }
 }
 
-/* Services - Mobile (общий для всех мобильных) */
 @media (max-width: 600px) {
   .services-container {
     gap: 14px;
@@ -123,7 +145,6 @@
   }
 }
 
-/* Дополнительная оптимизация для очень узких экранов */
 @media (max-width: 385px) {
   .service-item {
     max-width: 120px;
@@ -140,7 +161,6 @@
   }
 }
 
-/* --- Gallery Section --- */
 .gallery-section {
   max-width: 1320px;
   margin: 0 auto;
@@ -157,7 +177,6 @@
   margin-bottom: clamp(40px, 5vw, 50px);
 }
 
-/* Wrapper с кнопками и картинками */
 .gallery-wrapper {
   position: relative;
   display: flex;
@@ -165,8 +184,6 @@
   padding: 0 60px;
   box-sizing: border-box;
 }
-
-/* Контейнер картинок */
 .gallery-container {
   display: flex;
   flex-wrap: wrap;
@@ -175,7 +192,6 @@
   width: 100%;
 }
 
-/* Галерея: элементы */
 .gallery-item {
   flex: 0 0 calc(33.333% - 12px);
   max-width: 420px;
@@ -191,7 +207,6 @@
   display: block;
 }
 
-/* Кнопки */
 .gallery-prev,
 .gallery-next {
   position: absolute;
@@ -220,16 +235,12 @@
   fill: white;
 }
 
-/* --- Key Services Section --- */
-
-/* Контейнер для боковых отступов */
 .key-services-container {
   padding-left: 15px;
   padding-right: 15px;
   box-sizing: border-box;
 }
 
-/* Заголовок - ТАКИЕ ЖЕ ОТСТУПЫ КАК У GALLERY */
 .key-services-title {
   font-family: 'Poppins', sans-serif;
   display: flex;
@@ -280,7 +291,6 @@
   margin-left: 15px;
 }
 
-/* --- Формы --- */
 .contact-form-container {
   max-width: 1320px;
   margin: 0 auto;
@@ -288,13 +298,11 @@
   box-sizing: border-box;
 }
 
-/* Заголовок формы - ТАКИЕ ЖЕ ОТСТУПЫ КАК У GALLERY */
 .booking-form-title {
   font-family: 'Poppins', sans-serif;
   text-align: center;
   font-weight: 600;
   font-size: 2rem;
-  margin: clamp(40px, 5vw, 50px) 0 30px 0; /* ДОБАВИЛ ОТСТУП СНИЗУ 30px */
 }
 
 .contact-form {
@@ -343,14 +351,13 @@
   background-color: #005fa3;
 }
 
-/* ОСНОВНОЙ МЕДИА-ЗАПРОС ДЛЯ ПЛАНШЕТОВ 638px-991px */
 @media (max-width: 991px) and (min-width: 638px) {
   .contact-form-container {
-    padding: 0 40px; /* УВЕЛИЧИЛ ОТСТУПЫ ЧТОБЫ ФОРМА НЕ СМЕЩАЛАСЬ ВПРАВО */
+    padding: 0 40px; 
   }
   
   .contact-form {
-    max-width: 100%; /* ЗАНИМАЕТ ВСЮ ШИРИНУ КОНТЕЙНЕРА */
+    max-width: 100%; 
     margin: 0 auto;
   }
   
@@ -375,7 +382,6 @@
     height: 18px;
   }
   
-  /* Формы для планшета */
   .form-input {
     padding: 12px 16px;
     font-size: 15px;
@@ -388,7 +394,6 @@
     border-radius: 6px;
   }
   
-  /* Key Services для планшета */
   .key-services-wrapper {
     padding: 40px 30px;
     margin: 0 auto 40px auto;
@@ -405,7 +410,6 @@
     margin-left: 12px;
   }
   
-  /* Заголовки для планшета */
   .key-services-title,
   .booking-form-title {
     margin: clamp(35px, 4vw, 45px) 0 clamp(35px, 4vw, 45px) 0;
@@ -413,14 +417,13 @@
   }
   
   .booking-form-title {
-    margin-bottom: 25px; /* ПРОПОРЦИОНАЛЬНЫЙ ОТСТУП СНИЗУ */
+    margin-bottom: 25px; 
   }
 }
 
-/* Мобильные 406–633px */
 @media (max-width: 633px) and (min-width: 406px) {
   .contact-form-container {
-    padding: 0 30px; /* УВЕЛИЧИЛ ОТСТУПЫ */
+    padding: 0 30px; 
   }
   
   .contact-form {
@@ -447,8 +450,7 @@
     width: 16px;
     height: 16px;
   }
-  
-  /* Формы для мобильных */
+
   .form-group {
     margin-bottom: 16px;
   }
@@ -466,7 +468,6 @@
     border-radius: 5px;
   }
   
-  /* Key Services для мобильных */
   .key-services-wrapper {
     padding: 30px 25px;
     margin: 0 auto 30px auto;
@@ -489,7 +490,7 @@
     margin-left: 10px;
   }
   
-  /* Заголовки для мобильных */
+
   .key-services-title,
   .booking-form-title {
     margin: clamp(30px, 3vw, 40px) 0 clamp(30px, 3vw, 40px) 0;
@@ -502,14 +503,13 @@
   }
   
   .booking-form-title {
-    margin-bottom: 20px; /* ПРОПОРЦИОНАЛЬНЫЙ ОТСТУП СНИЗУ */
+    margin-bottom: 20px; 
   }
 }
 
-/* Мобильные ≤405px */
 @media (max-width: 405px) {
   .contact-form-container {
-    padding: 0 20px; /* УВЕЛИЧИЛ ОТСТУПЫ */
+    padding: 0 20px; 
   }
 
   .gallery-wrapper {
@@ -536,8 +536,7 @@
   .gallery-container {
     gap: 6px;
   }
-  
-  /* Формы для маленьких мобильных */
+
   .contact-form {
     padding: 0;
   }
@@ -554,7 +553,6 @@
     border-radius: 4px;
   }
   
-  /* Key Services для маленьких мобильных */
   .key-services-wrapper {
     padding: 25px 20px;
     margin: 0 auto 25px auto;
@@ -577,7 +575,7 @@
     margin-left: 8px;
   }
   
-  /* Заголовки для маленьких мобильных */
+
   .key-services-title,
   .booking-form-title {
     margin: clamp(25px, 2.5vw, 35px) 0 clamp(25px, 2.5vw, 35px) 0;
@@ -590,11 +588,10 @@
   }
   
   .booking-form-title {
-    margin-bottom: 15px; /* ПРОПОРЦИОНАЛЬНЫЙ ОТСТУП СНИЗУ */
+    margin-bottom: 15px;
   }
 }
 
-/* Key Services - Tablet */
 @media (max-width: 992px) {
   .key-services-container {
     padding-left: 20px;
@@ -602,7 +599,6 @@
   }
 }
 
-/* Key Services - Mobile */
 @media (max-width: 600px) {
   .key-services-container {
     padding-left: 15px;
@@ -614,13 +610,13 @@
   }
 }
 
-/* Очень маленькие экраны (до 360px) */
+
 @media (max-width: 360px) {
   .contact-form-container {
-    padding: 0 15px; /* УВЕЛИЧИЛ ОТСТУПЫ */
+    padding: 0 15px; 
   }
   
-  /* Формы */
+
   .form-input {
     padding: 7px 10px;
     font-size: 12px;
@@ -633,7 +629,7 @@
     font-size: 13px;
   }
   
-  /* Key Services */
+  
   .key-services-wrapper {
     padding: 20px 15px;
     margin: 0 auto 20px auto;
@@ -651,7 +647,7 @@
     margin-left: 6px;
   }
   
-  /* Заголовки для очень маленьких экранов */
+ 
   .key-services-title,
   .booking-form-title {
     margin: clamp(20px, 2vw, 30px) 0 clamp(20px, 2vw, 30px) 0;
@@ -664,14 +660,14 @@
   }
   
   .booking-form-title {
-    margin-bottom: 12px; /* ПРОПОРЦИОНАЛЬНЫЙ ОТСТУП СНИЗУ */
+    margin-bottom: 12px; 
   }
   .services-title{
     font-size: 21px;
   }
 }
 
-/* ДЕСКТОПНАЯ ВЕРСИЯ - ОБЕСПЕЧИВАЕМ ЕДИНООБРАЗИЕ */
+
 @media (min-width: 993px) {
   .services-container,
   .gallery-section,
@@ -699,8 +695,7 @@
     margin: 0 auto 50px auto;
     min-height: 400px;
   }
-  
-  /* Заголовки для десктопа */
+
   .key-services-title,
   .booking-form-title,
   .gallery-title,
@@ -709,6 +704,6 @@
   }
   
   .booking-form-title {
-    margin-bottom: 30px; /* ПРОПОРЦИОНАЛЬНЫЙ ОТСТУП СНИЗУ ДЛЯ ДЕСКТОПА */
+    margin-bottom: 30px; 
   }
 }
